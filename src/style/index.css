@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+@font-face {
+ font-family: VazirMedium;
+ src: url("./fonts/Vazir-Medium.eot");
+ src: url("./fonts/Vazir-Medium.eot?#iefix") format("embedded-opentype"),
+   url("./fonts/Vazir-Medium.woff2") format("woff2"),
+   url("./fonts/Vazir-Medium.woff") format("woff"),
+   url("./fonts/Vazir-Medium.ttf") format("truetype");
+ font-weight: 500;
+ font-display: swap;
+}
+@font-face {
+ font-family: VazirRegular;
+ src: url("./fonts/Vazir-Regular.eot");
+ src: url("./fonts/Vazir-Regular.eot?#iefix") format("embedded-opentype"),
+   url("./fonts/Vazir-Regular.woff2") format("woff2"),
+   url("./fonts/Vazir-Regular.woff") format("woff"),
+   url("./fonts/Vazir-Regular.ttf") format("truetype");
+ font-weight: normal;
+ font-display: swap;
+}
